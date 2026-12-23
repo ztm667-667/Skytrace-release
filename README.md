@@ -12,24 +12,23 @@
 
 ---
 
-## Core Pages Preview
+## Contributors & Partners
 
-> The screenshots below highlight the 5 core pages. See **Full Feature Breakdown** below for every tool included in Skytrace.
+- **Creator & Lead Developer**: Harry ([ztm667-667](https://github.com/ztm667-667))
+- **Code & Engineering Contributors**: [Yuki-Kitayama](https://github.com/Yuki-Kitayama), Daohui Xie, dot
+- **VE Handoff Partner (FH6 Vinyl Group Editor)**: [KlaraStellaa](https://github.com/KlaraStellaa) ([FH6-Vinyl-Group-Editor](https://github.com/KlaraStellaa/FH6-Vinyl-Group-Editor))
+- **LOGO Library Partner**: 彩绘公社 (Livery Commune)
+- **Original LOGO Creators**: 暴躁老面, 隐性显杏珠, 冰晶, Sh1onQwQ, Aoba, F3ankk *(Please respect original creators and do not re-share their vinyl groups.)*
 
-### 1. Create — Drag & Drop Entry
-![Create Home](assets/01-create-home.jpg)
+---
 
-### 2. Ready to Create — Split Crop, Cutout & Generation Modes
-![Ready to Create](assets/02-ready-to-create.jpg)
+## Quick Start
 
-### 3. Import — Memory Import & Save Import
-![Import](assets/03-import.jpg)
+1. Download the latest Windows x64 archive from **Releases** (coming soon).
+2. Extract the entire archive to a folder (keep `Skytrace.exe` together with its bundled DLLs, Qt plugins, and resource packs).
+3. Launch `Skytrace.exe`. Click the globe icon in the top-right corner to switch UI text language at any time (**English / 简体中文 / 繁體中文 / 日本語 / 한국어**).
 
-### 4. LOGO Library — 314 Built-in Offline Logos
-![LOGO Library](assets/04-logo-library.jpg)
-
-### 5. Files — Local Files & Game Saves Organizer
-![Files and Game Saves](assets/05-files-saves.jpg)
+> **Save Safety Notice**: Always **close Forza Horizon 6 completely** and wait for cloud sync to finish before using **Save Import** or **Game Saves** write operations. Keep a manual backup of your save folder.
 
 ---
 
@@ -56,7 +55,7 @@
 
 ### 2. Local Refinement (Region Refine)
 - **Strict Polygon Hard Constraints**: Add layers inside any custom polygon region with zero spill or pixel changes outside the boundary.
-- **Same Fine 15 GPU Engine**: High layer utilization and fast convergence.
+- **Same Fine 15 GPU Engine**: High layer utilization and fast convergence, with optional manual total layer budget override (auto-managed by default).
 - **History Timeline & 4-View Comparison**: Browse every refinement node, undo/redo, discard unconfirmed redraws, or confirm to keep. Compare **Current Kept / Before Last Redraw / Original Base / Diff Highlight** with synchronized zoom & pan.
 - **Batch & Direct Handoff**: Select any finished artwork from a batch to refine, then export `JSON` / `SVG`, send directly to **Import**, or hand off to **VE**.
 
@@ -69,7 +68,7 @@
 - **Curated Offline Pack**: 314 deduplicated community logos from 6 creators packed in a compact compressed asset bundle.
 - **Fast Discovery**: Filter by category or creator, search in real time, and multi-select across categories.
 - **Local SVG Management**: Import your own local SVGs into the library, delete single or multiple imported copies (original files and built-in logos are always protected).
-- **One-Click Actions**: Export SVG or single/double-click import directly into the game (with creator copyright notice).
+- **One-Click Actions**: Export SVG or single/double-click import directly into the game (with first-time creator copyright notice).
 
 ### 5. Files (Local Files & Game Saves Organizer)
 - **Local Files**: Opens your local `temp` folder by default to search, preview, and multi-select generated `JSON` / `SVG` files.
@@ -87,23 +86,26 @@
 
 ---
 
-## Quick Start
+## Core Pages Preview
 
-1. Download the latest Windows x64 archive from **Releases** (coming soon).
-2. Extract the entire archive to a folder (keep `Skytrace.exe` together with its bundled DLLs, Qt plugins, and resource packs).
-3. Launch `Skytrace.exe`. Click the globe icon in the top-right corner to switch UI text language at any time.
+### 1. Create — Drag & Drop Entry
+![Create Home](assets/01-create-home.jpg)
 
-> **Save Safety Notice**: Always **close Forza Horizon 6 completely** and wait for cloud sync to finish before using **Save Import** or **Game Saves** write operations. Keep a manual backup of your save folder.
+### 2. Ready to Create — Split Crop, Cutout & Generation Modes
+![Ready to Create](assets/02-ready-to-create.jpg)
+
+### 3. Import — Memory Import & Save Import
+![Import](assets/03-import.jpg)
+
+### 4. LOGO Library — 314 Built-in Offline Logos
+![LOGO Library](assets/04-logo-library.jpg)
+
+### 5. Files — Local Files & Game Saves Organizer
+![Files and Game Saves](assets/05-files-saves.jpg)
 
 ---
-
-## Contributors
-
-- **Creator & Lead Developer**: Harry ([ztm667-667](https://github.com/ztm667-667))
-- **Code & Engineering Contributors**: Daohui Xie, dot, Yuki-Kitayama
-- **LOGO Library Partner**: 彩绘公社 (Livery Commune)
-- **Original LOGO Creators**: 暴躁老面, 隐性显杏珠, 冰晶, Sh1onQwQ, Aoba, F3ankk *(Please respect original creators and do not re-share their vinyl groups.)*
 
 ## Links
 
 - **Source Repository**: [ztm667-667/Skytrace](https://github.com/ztm667-667/Skytrace)
+- **FH6 Vinyl Group Editor (VE)**: [KlaraStellaa/FH6-Vinyl-Group-Editor](https://github.com/KlaraStellaa/FH6-Vinyl-Group-Editor)
