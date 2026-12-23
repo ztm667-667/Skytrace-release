@@ -97,6 +97,13 @@
 
 ---
 
+## 기여자 및 감사
+
+- **프로젝트 기획 및 핵심 개발**: Harry ([ztm667-667](https://github.com/ztm667-667))
+- **코드 및 엔지니어링 기여**: Daohui Xie, dot, Yuki-Kitayama
+- **LOGO 라이브러리 파트너**: 彩绘公社 (Livery Commune)
+- **LOGO 원본 제작자**: 暴躁老面, 隐性显杏珠, 冰晶, Sh1onQwQ, Aoba, F3ankk *(원작자를 존중해 주시고 비닐 그룹을 재공유하지 말아 주세요.)*
+
 ## 링크
 
 - **소스 코드 저장소**: [ztm667-667/Skytrace](https://github.com/ztm667-667/Skytrace)

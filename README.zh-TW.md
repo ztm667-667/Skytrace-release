@@ -97,6 +97,13 @@
 
 ---
 
+## 貢獻者與致謝
+
+- **專案發起與核心開發**：Harry（[ztm667-667](https://github.com/ztm667-667)）
+- **程式碼與工程貢獻**：Daohui Xie、dot、Yuki-Kitayama
+- **LOGO 庫合作夥伴**：彩繪公社
+- **LOGO 素材原作者**：暴躁老面、隐性显杏珠、冰晶、Sh1onQwQ、Aoba、F3ankk（請尊重原創作者，禁止共享其彩繪分組）
+
 ## 相關連結
 
 - **原始碼倉庫**：[ztm667-667/Skytrace](https://github.com/ztm667-667/Skytrace)

@@ -97,6 +97,13 @@
 
 ---
 
+## Contributors
+
+- **Creator & Lead Developer**: Harry ([ztm667-667](https://github.com/ztm667-667))
+- **Code & Engineering Contributors**: Daohui Xie, dot, Yuki-Kitayama
+- **LOGO Library Partner**: 彩绘公社 (Livery Commune)
+- **Original LOGO Creators**: 暴躁老面, 隐性显杏珠, 冰晶, Sh1onQwQ, Aoba, F3ankk *(Please respect original creators and do not re-share their vinyl groups.)*
+
 ## Links
 
 - **Source Repository**: [ztm667-667/Skytrace](https://github.com/ztm667-667/Skytrace)
