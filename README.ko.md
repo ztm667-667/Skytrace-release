@@ -1,6 +1,6 @@
 <div align="center">
 
-# SKYTRACE
+<img src="assets/skytrace-logo.png" alt="SKYTRACE" width="340" />
 
 **Forza Horizon 6용 무료 · 경량 · GPU 가속 리버리 및 비닐 스튜디오**
 

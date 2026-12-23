@@ -1,6 +1,6 @@
 <div align="center">
 
-# SKYTRACE
+<img src="assets/skytrace-logo.png" alt="SKYTRACE" width="340" />
 
 **Free, Portable, GPU-Accelerated Livery & Vinyl Studio for Forza Horizon 6**
 

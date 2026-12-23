@@ -1,6 +1,6 @@
 <div align="center">
 
-# SKYTRACE
+<img src="assets/skytrace-logo.png" alt="SKYTRACE" width="340" />
 
 **Forza Horizon 6 向け 無料・軽量・GPU 高速化バイナル＆痛車制作スタジオ**
 

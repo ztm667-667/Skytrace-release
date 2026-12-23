@@ -1,6 +1,6 @@
 <div align="center">
 
-# SKYTRACE
+<img src="assets/skytrace-logo.png" alt="SKYTRACE" width="340" />
 
 **面向《极限竞速：地平线 6》的免费、轻量、GPU 加速涂装与彩绘工作台**
 
