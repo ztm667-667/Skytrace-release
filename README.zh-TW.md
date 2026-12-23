@@ -24,7 +24,7 @@
 
 ## 快速開始
 
-1. 從本倉庫 [**Releases**](https://github.com/ztm667-667/Skytrace-release/releases/latest) 頁面下載最新 Windows x64 壓縮檔。
+1. 從本倉庫 [**Releases**](https://github.com/ztm667-667/Skytrace-release/releases/latest) 頁面下載最新 Windows x64 壓縮檔（`Skytrace20270101.zip`）。
 2. 將壓縮檔**完整解壓縮**至任意資料夾（請保留 `Skytrace.exe` 同目錄的執行庫、Qt 外掛與資源包）。
 3. 執行 `Skytrace.exe`，點擊右上角地球圖示即可自由切換五種文字語言（**English / 简体中文 / 繁體中文 / 日本語 / 한국어**）。
 
