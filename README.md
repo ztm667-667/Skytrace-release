@@ -15,7 +15,7 @@
 ## Contributors & Partners
 
 - **Creator & Lead Developer**: Harry ([ztm667-667](https://github.com/ztm667-667))
-- **Code & Engineering Contributors**: [Yuki-Kitayama](https://github.com/Yuki-Kitayama), Daohui Xie, dot
+- **Code & Engineering Contributors**: [Yuki-Kitayama](https://github.com/Yuki-Kitayama), [F3ankk (Daohui Xie)](https://github.com/F3ankk)
 - **VE Handoff Partner (FH6 Vinyl Group Editor)**: [KlaraStellaa](https://github.com/KlaraStellaa) ([FH6-Vinyl-Group-Editor](https://github.com/KlaraStellaa/FH6-Vinyl-Group-Editor))
 - **LOGO Library Partner**: 彩绘公社 (Livery Commune)
 - **Original LOGO Creators**: 暴躁老面, 隐性显杏珠, 冰晶, Sh1onQwQ, Aoba, F3ankk *(Please respect original creators and do not re-share their vinyl groups.)*

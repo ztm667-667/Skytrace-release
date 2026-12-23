@@ -15,7 +15,7 @@
 ## コントリビューター＆協力パートナー
 
 - **プロジェクト発起・メイン開発**：Harry（[ztm667-667](https://github.com/ztm667-667)）
-- **コード・エンジニアリング貢献**：[Yuki-Kitayama](https://github.com/Yuki-Kitayama)、Daohui Xie、dot
+- **コード・エンジニアリング貢献**：[Yuki-Kitayama](https://github.com/Yuki-Kitayama)、[F3ankk (Daohui Xie)](https://github.com/F3ankk)
 - **VE 連携パートナー（FH6 Vinyl Group Editor）**：[KlaraStellaa](https://github.com/KlaraStellaa)（[FH6-Vinyl-Group-Editor](https://github.com/KlaraStellaa/FH6-Vinyl-Group-Editor)）
 - **LOGO ライブラリ協力**：彩绘公社（Livery Commune）
 - **LOGO 素材原作者**：暴躁老面、隐性显杏珠、冰晶、Sh1onQwQ、Aoba、F3ankk（原作者を尊重し、バイナルグループの再共有はご遠慮ください）

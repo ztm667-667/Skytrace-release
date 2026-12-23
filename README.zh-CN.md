@@ -15,7 +15,7 @@
 ## 贡献者与合作者
 
 - **项目发起与核心开发**：Harry（[ztm667-667](https://github.com/ztm667-667)）
-- **代码与工程贡献**：[Yuki-Kitayama](https://github.com/Yuki-Kitayama)、Daohui Xie、dot
+- **代码与工程贡献**：[Yuki-Kitayama](https://github.com/Yuki-Kitayama)、[F3ankk (Daohui Xie)](https://github.com/F3ankk)
 - **手绘联动合作（FH6 Vinyl Group Editor / VE）**：[KlaraStellaa](https://github.com/KlaraStellaa)（[FH6-Vinyl-Group-Editor](https://github.com/KlaraStellaa/FH6-Vinyl-Group-Editor)）
 - **LOGO 库合作伙伴**：彩绘公社
 - **LOGO 素材原作者**：暴躁老面、隐性显杏珠、冰晶、Sh1onQwQ、Aoba、F3ankk（请尊重原创作者，禁止共享其彩绘分组）
