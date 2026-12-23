@@ -24,7 +24,7 @@
 
 ## クイックスタート
 
-1. **Releases** ページから最新の Windows x64 版 ZIP をダウンロードします（近日公開予定）。
+1. [**Releases**](https://github.com/ztm667-667/Skytrace-release/releases/latest) ページから最新の Windows x64 版 ZIP をダウンロードします。
 2. ZIP を任意のフォルダへ**すべて展開**してください（`Skytrace.exe` と同梱の DLL・Qt プラグイン・リソースパックは同じフォルダに維持してください）。
 3. `Skytrace.exe` を起動し、右上の地球アイコンから **日本語** に切り替えてご利用ください。
 

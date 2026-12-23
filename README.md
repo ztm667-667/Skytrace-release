@@ -24,7 +24,7 @@
 
 ## Quick Start
 
-1. Download the latest Windows x64 archive from **Releases** (coming soon).
+1. Download the latest Windows x64 archive from [**Releases**](https://github.com/ztm667-667/Skytrace-release/releases/latest).
 2. Extract the entire archive to a folder (keep `Skytrace.exe` together with its bundled DLLs, Qt plugins, and resource packs).
 3. Launch `Skytrace.exe`. Click the globe icon in the top-right corner to switch UI text language at any time (**English / 简体中文 / 繁體中文 / 日本語 / 한국어**).
 

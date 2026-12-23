@@ -24,7 +24,7 @@
 
 ## 快速开始
 
-1. 从本仓库 **Releases** 页面下载最新 Windows x64 压缩包（即将发布）。
+1. 从本仓库 [**Releases**](https://github.com/ztm667-667/Skytrace-release/releases/latest) 页面下载最新 Windows x64 压缩包。
 2. 将压缩包**完整解压**到任意目录（请保留 `Skytrace.exe` 同目录的运行库、Qt 插件与资源包）。
 3. 双击启动 `Skytrace.exe`，点击右上角地球图标即可自由切换五种文本语言（**English / 简体中文 / 繁體中文 / 日本語 / 한국어**）。
 

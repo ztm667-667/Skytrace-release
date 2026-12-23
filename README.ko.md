@@ -24,7 +24,7 @@
 
 ## 빠른 시작
 
-1. **Releases** 페이지에서 최신 Windows x64 압축 파일을 다운로드합니다(곧 공개 예정).
+1. [**Releases**](https://github.com/ztm667-667/Skytrace-release/releases/latest) 페이지에서 최신 Windows x64 압축 파일을 다운로드합니다.
 2. 압축 파일 전체를 폴더에 **완전히 압축 해제**합니다(`Skytrace.exe`와 함께 포함된 DLL, Qt 플러그인, 리소스 팩을 같은 폴더에 유지하세요).
 3. `Skytrace.exe`를 실행한 뒤 우측 상단 지구본 아이콘을 눌러 원하는 텍스트 언어로 전환해 사용하세요.
 
