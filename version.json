@@ -2,14 +2,14 @@
     "schema":  1,
     "version":  "2027.01.01",
     "protocol":  7,
-    "published":  "2026-12-23T16:39:33Z",
+    "published":  "2026-12-24T15:49:00Z",
     "notes_url":  "https://github.com/ztm667-667/Skytrace-release",
     "assets":  [
                    {
-                       "url":  "https://github.com/ztm667-667/Skytrace-release/releases/download/v2027.01.01/Skytrace20270101.zip",
+                       "url":  "https://raw.githubusercontent.com/ztm667-667/Skytrace-release/main/files/Skytrace20270101.zip",
                        "id":  "win64",
-                       "bytes":  75609396,
-                       "sha256":  "6ee45e561d4f068c716b8de5c76150cc9ef2ded674dd4cd03afe1b69536fbd23"
+                       "bytes":  75612563,
+                       "sha256":  "83ccde9385466d10cbecc580405e9731913b48d5fda8bb84195234d368fe3003"
                    }
                ]
 }
