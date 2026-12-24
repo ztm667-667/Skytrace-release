@@ -6,7 +6,7 @@
     "notes_url":  "https://github.com/ztm667-667/Skytrace-release",
     "assets":  [
                    {
-                       "url":  "https://raw.githubusercontent.com/ztm667-667/Skytrace-release/main/files/Skytrace20270101.zip",
+                       "url":  "https://github.com/ztm667-667/Skytrace-release/releases/download/v2027.01.01/Skytrace20270101.zip",
                        "id":  "win64",
                        "bytes":  75612563,
                        "sha256":  "83ccde9385466d10cbecc580405e9731913b48d5fda8bb84195234d368fe3003"
